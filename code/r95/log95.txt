@@ -1,0 +1,2 @@
+fits done {'AS': 1576635, 'DWU': 1579160}
+sims done

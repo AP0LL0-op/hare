@@ -1,0 +1,13 @@
+# Raw third-party data: download from original sources, never commit
+data/raw/
+*.pkl
+*.mat
+
+# Large regenerable intermediates
+results/large/
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+withheld/

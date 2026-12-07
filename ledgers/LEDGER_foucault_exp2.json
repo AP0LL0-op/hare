@@ -1,0 +1,54 @@
+{
+ "dataset": "Foucault 2026 exp 2 (random-walk-env)",
+ "split_seed": 20261206,
+ "method": "numpy default_rng(seed).permutation over sorted folder names; first 15 = A",
+ "half_A": [
+  "sub-h95ac1d43232f1fbc",
+  "sub-h0e7ddbe197a4b5b4",
+  "sub-h7f1f454e3a2ed9bb",
+  "sub-h1c16cf0c65d5b561",
+  "sub-h91e566409720eb65",
+  "sub-h0405aad6b0270b85",
+  "sub-h254f8d9d90386a3b",
+  "sub-h412558534c0ff4f9",
+  "sub-h39bbff7865e874ea",
+  "sub-hbdc564eb4088f4cf",
+  "sub-h4a3a5a1b71bd6dae",
+  "sub-hcc27c4fca395d18a",
+  "sub-h52a75e0ac7278d87",
+  "sub-hcc28975d61ceb393",
+  "sub-ha1cf0ab6d51c1f2d"
+ ],
+ "half_B_sealed": {
+  "sub-h51ea9544b6f4715f": "dc638c2d206d8357a869b73b519071bf9d9f81c697f24a68a43e6170daec77ca",
+  "sub-hbddf20b01b1286de": "6ab29bf6c937c450fbf416aa2e025dfc312a1d08f428f1632adb435834b659fb",
+  "sub-h815899d0b20193e9": "09f405248902aaa4035887f34c314880d7e4397ca9c4611192c73c1498c0251b",
+  "sub-h4990ca0da126dcd0": "75869ddc57ebda170bda13097a445ee031bcf8bc94ec05f6439bb4da7ddee257",
+  "sub-h09c2b04e42f98e88": "d23f380a8f58c2fc98747a74f07db7478482cac8c4ceffdf19e87d95ea82f7c7",
+  "sub-hcc998d4967aef4a0": "a2c041ea015563d8212c9a3144b65f186c66fc38093ae0872c8498310ac39620",
+  "sub-he7a5f624ba81143e": "1630e32e8bcefb8a9e7c466197ad25e2a002be9e5acd641530076439a77cc878",
+  "sub-h34ecc5929b10a28a": "9484c2cdb3861d4fe49d2db8ff8271b0c25fc45e8b9a98b592fea328a2f64093",
+  "sub-h0e3a0a3d84cae15c": "96faef83c06b086e4948b28ba4497be8ef5f204c57e2e4371e0774401a502dad",
+  "sub-h54d00f616ec51c11": "2717522eda861b80669fc0ba3b1ac562412b6295c0241ada6592f339f70bdf22",
+  "sub-h64e4bf763a205c8e": "cdb25e5b226948d72c5c44d76b72104c73e2b8e397557d9f2bfe74fa11daa407",
+  "sub-h436690077cff793d": "0cad889c92bd68f020d4f4b0c7000a3d04811ca34d53320cad981ce82dabc33f",
+  "sub-h95da153d1d86267f": "6d55f4933c6e99d306c3825ac1e2d2cafdeeaa5224841aa55f960070d5360ce5",
+  "sub-h92a04cdeb76d1adb": "10c2d8d49bb66f8494e764ce914150fb13da2096eb6e53f5e8cbd7032a2c1205",
+  "sub-hfaabe025cc7ff397": "2e6c88c78f55e4b813260b975138538f4da0015b1e891b9b719be099a74c5ec2"
+ },
+ "looks": [
+  {
+   "date": "2026-12-06",
+   "half": "A",
+   "round": "R76",
+   "what": "pre-registered P1-P5, then full report",
+   "verdict": "not confirmed: P1 PASS, P2 PASS, P3 FAIL (M1S 12.30 vs M1N 15.55, CI -3.64..-3.13, > 6.0), P4 FAIL, P5 PASS"
+  },
+  {
+   "date": "2026-12-06",
+   "half": "A",
+   "round": "R76",
+   "what": "full report after verdict: shared and own-population behavior, knob medians, per-person"
+  }
+ ]
+}

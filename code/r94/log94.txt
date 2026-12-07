@@ -1,0 +1,2 @@
+fits done {'Madd': 1576424, 'Msat': 1576448, 'Gadd': 1588052, 'Gsat': 1583597}
+sims done
