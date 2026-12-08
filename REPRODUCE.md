@@ -39,7 +39,7 @@ Recruitment-platform IDs (Prolific IDs in the Foucault datasets, worker codes in
 
 ## Withheld per-person results
 
-Per-person results for Nassar et al. 2021, Loosen et al. 2024 and Seow & Gillan 2020 are withheld until those authors agree to sharing derived fits (requested Dec 7, 2026). Group summaries, including the full sealed test 2 summary, are public, and `tools/compare_results.py` compares a rerun against the summary when per-person rows are withheld. `tools/withhold.py` documents exactly what was removed.
+Per-person results for Nassar et al. 2021 and Loosen et al. 2024 are withheld until those authors agree to sharing derived fits (requested Dec 7, 2026). Seow & Gillan 2020 per-person results, including the full sealed test 2 results, are posted with the authors' permission. Group summaries for all datasets are public, and `tools/compare_results.py` compares a rerun against the summary when per-person rows are withheld. `tools/withhold.py` documents exactly what was removed.
 
 ## Verification record (Dec 7, 2026)
 
