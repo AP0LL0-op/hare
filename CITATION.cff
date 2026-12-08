@@ -5,6 +5,7 @@ authors:
   - family-names: Bostain
     given-names: Vincent
 version: 1.0.0
+doi: 10.5281/zenodo.24958375
 date-released: 2026-12-07
 license: Apache-2.0
 repository-code: "https://github.com/AP0LL0-op/mish"

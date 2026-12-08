@@ -1,5 +1,7 @@
 # Mish
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24958375.svg)](https://doi.org/10.5281/zenodo.24958375)
+
 A local learner for noisy, changing feedback, benchmarked against human behavior on the predictive-inference ("helicopter") task.
 
 Mish is built only from local parts (each quantity is stored and updated where it is used) plus one global all-or-none reset signal. It was developed on 963 sessions (744 people) from 8 public datasets, frozen, and tested once on two sealed datasets:
@@ -50,4 +52,4 @@ Code and analyses were written and run by Claude (Anthropic) under the author's 
 
 ## Citation
 
-Citation and Zenodo DOI to add on release.
+Version 1.0 is archived on Zenodo: [doi:10.5281/zenodo.24958375](https://doi.org/10.5281/zenodo.24958375). Citation details are in `CITATION.cff`.
