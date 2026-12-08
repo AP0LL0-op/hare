@@ -1,12 +1,12 @@
-# Mish
+# HARE
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24958374.svg)](https://doi.org/10.5281/zenodo.24958374)
 
 A local learner for noisy, changing feedback, benchmarked against human behavior on the predictive-inference ("helicopter") task.
 
-The name comes from the project's earlier model, M1S-h. Mish is unrelated to the Mish activation function used in deep learning (Misra, 2019).
+HARE stands for Hold And REset. Inside the code, the model is still called Mish (MiSh-L), after its predecessor M1S-h; those names stay because the frozen files must remain byte-identical to their recorded hashes.
 
-Mish is built only from local parts (each quantity is stored and updated where it is used) plus one global all-or-none reset signal. It was developed on 963 sessions (744 people) from 8 public datasets, frozen, and tested once on two sealed datasets:
+HARE is built only from local parts (each quantity is stored and updated where it is used) plus one global all-or-none reset signal. It was developed on 963 sessions (744 people) from 8 public datasets, frozen, and tested once on two sealed datasets:
 
 | Sealed test | People | Pre-registered verdict |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Preprint: link to add.
 
 ```
 code/        one folder per round (R24–R108, D86–D97), each with PREREG.md, code and FINDINGS.md
-  r99/       Mish (MiSh-L), the frozen model used in both sealed tests
+  r99/       HARE (MiSh-L in the code), the frozen model used in both sealed tests
   r104/      sealed test 1, textbook and fair Bayesian comparison models, FROZEN.txt hashes
   r105/      sealed test 2, FROZEN.txt hashes
 ledgers/     lockbox split records: seeds, person lists, SHA-256 of sealed files

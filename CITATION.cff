@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "Mish: a local learner, and the response stage behind human-like learning"
+title: "HARE: a local learner, and the response stage behind human-like learning"
 authors:
   - family-names: Bostain
     given-names: Vincent
@@ -9,7 +9,7 @@ version: 1.0.0
 doi: 10.5281/zenodo.24958375
 date-released: 2026-12-07
 license: Apache-2.0
-repository-code: "https://github.com/AP0LL0-op/mish"
+repository-code: "https://github.com/AP0LL0-op/hare"
 keywords:
   - learning
   - predictive inference
@@ -17,7 +17,7 @@ keywords:
   - computational modeling
   - local learning rules
 abstract: >-
-  Code, pre-registrations, findings, lockbox ledgers and results for Mish, a learner built
+  Code, pre-registrations, findings, lockbox ledgers and results for HARE (Hold And REset), a learner built
   from local parts plus one global all-or-none reset, benchmarked against human behavior on
   the predictive-inference task. Includes tools to rebuild the prepared data from the
   original public datasets and to rerun both pre-registered sealed tests.

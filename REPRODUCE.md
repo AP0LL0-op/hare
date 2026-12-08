@@ -1,4 +1,4 @@
-# Reproducing Mish
+# Reproducing HARE
 
 ## 1. Check the frozen code
 
