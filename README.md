@@ -4,6 +4,8 @@
 
 A local learner for noisy, changing feedback, benchmarked against human behavior on the predictive-inference ("helicopter") task.
 
+The name comes from the project's earlier model, M1S-h. Mish is unrelated to the Mish activation function used in deep learning (Misra, 2019).
+
 Mish is built only from local parts (each quantity is stored and updated where it is used) plus one global all-or-none reset signal. It was developed on 963 sessions (744 people) from 8 public datasets, frozen, and tested once on two sealed datasets:
 
 | Sealed test | People | Pre-registered verdict |
