@@ -11,6 +11,10 @@ Mish is built only from local parts (each quantity is stored and updated where i
 | Foucault, Weber & Hunt, exp 2 (random walk) | 15 | Confirmed |
 | Seow & Gillan 2020 (Vaghi-design task) | 219 | Not confirmed |
 
+The pre-registrations are the `PREREG.md` files in each round folder. They were frozen before each sealed test was opened but were not submitted to a public registry, so their timing is not independently verified.
+
+The main finding concerns the response stage (perception noise, a hold threshold, update noise that grows with the move, and lapses). Response terms of this kind come from earlier models of the task, notably Nassar et al. (2021, *Brain*) and Bruckner et al. (2025, *Psychological Review*); the preprint measures how much they matter compared with the learning engine. He et al. (2025, bioRxiv) also pair local plasticity with a reset signal, in a detailed circuit model. See the preprint's "Earlier work" paragraphs.
+
 Preprint: link to add.
 
 ## Repository layout
