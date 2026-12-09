@@ -35,11 +35,17 @@ Requirements: Python 3 with numpy, scipy and pandas. `seal104.py` uses 2 worker 
 
 ## Participant IDs
 
-Recruitment-platform IDs (Prolific IDs in the Foucault datasets, worker codes in Seow & Gillan) are replaced throughout `results/` and `ledgers/` by `h` + the first 16 hex digits of SHA-256(`mish-v1|` + ID) (`tools/pseudo.py`). Lab-assigned study codes are kept. The hash is deterministic, so reruns from the original public data map onto the published IDs, and `tools/compare_results.py` applies it before comparing.
+Recruitment-platform IDs (Prolific IDs in the Foucault datasets, including Foucault & Meyniel 2024, and worker codes in Seow & Gillan) are replaced throughout `results/` and `ledgers/` by `h` + the first 16 hex digits of SHA-256(`mish-v1|` + ID) (`tools/pseudo.py`). Lab-assigned study codes are kept. The hash is deterministic, so reruns from the original public data map onto the published IDs, and `tools/compare_results.py` applies it before comparing.
 
 ## Withheld per-person results
 
-Per-person results for Nassar et al. 2021 and Loosen et al. 2024 are withheld until those authors agree to sharing derived fits (requested Dec 7, 2026). Seow & Gillan 2020 per-person results, including the full sealed test 2 results, are posted with the authors' permission. Group summaries for all datasets are public, and `tools/compare_results.py` compares a rerun against the summary when per-person rows are withheld. `tools/withhold.py` documents exactly what was removed.
+Per-person results for Nassar et al. 2021 and Loosen et al. 2024 are withheld until those authors agree to sharing derived fits (requested Dec 7, 2026). Seow & Gillan 2020 per-person results, including the full sealed test 2 results, are posted with the authors' permission. Group summaries for all datasets are public, and `tools/compare_results.py` compares a rerun against the summary when per-person rows are withheld. `tools/withhold.py` documents exactly what was removed. The same rule applies to the v2 results (R110–R133). In v2, per-person results for Wall & Cooper and Simoens et al. (OSF projects with no license) and Vaghi et al. 2017 (license not yet verified) are also withheld, pending the authors' permission. Their group summaries and the sealed-test verdicts are public.
+
+## v2 notes
+
+- The v2 runners hard-code the author's PC path `/home/apollo/biological computing/r110run/bc` (R111: `.../r111run/bc`); `tools/setup_run.py` covers v1 only, so rewrite that path to run v2 elsewhere.
+- Ledger files are published with pseudonymized IDs. The `FROZEN*.txt` hashes of ledgers refer to the original files with platform IDs. The split scripts (`code/fm24/split_fm24.py`) regenerate the same person lists from the original archive.
+- Raw data, the sealed zips and the unopened split C of Foucault & Meyniel 2024 are not in this repository.
 
 ## Verification record (Dec 7, 2026)
 

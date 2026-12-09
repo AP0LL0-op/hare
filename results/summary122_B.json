@@ -1,0 +1,63 @@
+{
+ "half": "B",
+ "n": 52,
+ "EN_minus_GD": -60.4,
+ "n_EN_better": 21,
+ "n_tied": 18,
+ "n_EN_worse": 13,
+ "EN_minus_N21": 654.2,
+ "n_EN_better_than_N21": 20,
+ "GD_minus_N21": 714.6,
+ "n_GD_better_than_N21": 19,
+ "EN_minus_MISH": 475.8,
+ "n_EN_better_than_MISH": 8,
+ "GD_minus_MISH": 536.1,
+ "n_GD_better_than_MISH": 3,
+ "EN_minus_RBOS": 161.6,
+ "n_EN_better_than_RBOS": 25,
+ "GD_minus_RBOS": 222.0,
+ "n_GD_better_than_RBOS": 22,
+ "by_experiment_EN_minus_GD": {
+  "sim1B": -34.0,
+  "sim2B": -26.4
+ },
+ "behavior": {
+  "stickiness": {
+   "observed": 0.16670878836443864,
+   "sim_GD": 0.01362706591601421,
+   "sim_EN": 0.028304436242308908,
+   "err_GD": 0.15308172244842444,
+   "err_EN": 0.13840435212212973,
+   "ci_errEN_minus_errGD": [
+    -0.019253010780946135,
+    -0.010408752566236495
+   ]
+  },
+  "drift": {
+   "observed": 0.06794871794871796,
+   "sim_GD": 0.004895833333333332,
+   "sim_EN": 0.008673878205128206,
+   "err_GD": 0.06305288461538462,
+   "err_EN": 0.059274839743589755,
+   "ci_errEN_minus_errGD": [
+    -0.0055009515224359005,
+    -0.0022195512820512853
+   ]
+  },
+  "profile": {
+   "err_GD": 8.42277372007047,
+   "err_EN": 8.550072992954227,
+   "ci_EN_minus_GD": [
+    0.0057640013002524335,
+    0.23999051588881254
+   ]
+  }
+ },
+ "criteria": {
+  "H1_EN_beats_GD_fit": false,
+  "H2_EN_closer_on_stickiness": true,
+  "H3_EN_closer_on_drift_reported_only": true,
+  "H4_profile_not_worse": false
+ },
+ "verdict": "EN NOT CONFIRMED by the pre-registered rule"
+}

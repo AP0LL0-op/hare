@@ -1,0 +1,78 @@
+{
+ "split": "B",
+ "n": 38,
+ "H6_minus_GD": -1516.5,
+ "per_person": -39.91,
+ "n_H6_better": 21,
+ "wilcoxon_p_one_sided": 0.0038370897055566397,
+ "k_counts": {
+  "0.25": 3,
+  "0.33": 3,
+  "0.45": 1,
+  "0.6": 1,
+  "0.8": 5,
+  "1.0": 17,
+  "1.3": 3,
+  "1.7": 5
+ },
+ "H6_minus_N21B": 113.0,
+ "n_H6_better_than_N21B": 23,
+ "GD_minus_N21B": 1629.5,
+ "n_GD_better_than_N21B": 22,
+ "H6_minus_RBOSB": -2688.8,
+ "n_H6_better_than_RBOSB": 35,
+ "GD_minus_RBOSB": -1172.4,
+ "n_GD_better_than_RBOSB": 29,
+ "H6_minus_MISH": -1562.5,
+ "n_H6_better_than_MISH": 30,
+ "GD_minus_MISH": -46.1,
+ "n_GD_better_than_MISH": 23,
+ "H6SU_minus_H6": -417.4,
+ "by_study_H6_minus_GD": {
+  "ada-pos": -216.1,
+  "ada-pos-prob": -836.0,
+  "ada-prob-pos": -464.4
+ },
+ "copiers": {
+  "n": 1,
+  "H6_minus_GD": -533.8,
+  "others_H6_minus_GD": -982.7
+ },
+ "behavior": {
+  "full_jump_share": {
+   "observed": 0.11623992413466097,
+   "sim_GD": 0.08291903745851115,
+   "sim_H6": 0.09041073968705546,
+   "err_GD": 0.033320886676149825,
+   "err_H6": 0.025829184447605513,
+   "ci_errH6_minus_errGD": [
+    -0.018627637505926987,
+    0.00022649952584161945
+   ]
+  },
+  "zero_share": {
+   "observed": 0.2902560455192035,
+   "sim_GD": 0.28633594120436234,
+   "sim_H6": 0.28582622095779997,
+   "err_GD": 0.003920104314841133,
+   "err_H6": 0.004429824561403506,
+   "ci_errH6_minus_errGD": [
+    -0.004822412873399717,
+    0.00569653864390705
+   ]
+  },
+  "profile": {
+   "err_GD": 2.5795296336731974,
+   "err_H6": 2.2769728491574384,
+   "ci_H6_minus_GD": [
+    -1.3781034161146117,
+    0.42130981887290075
+   ]
+  }
+ },
+ "criteria": {
+  "P1_fit_sum_and_wilcoxon": true,
+  "P2_profile_not_worse": true
+ },
+ "verdict": "HARE-6 CONFIRMED -> adopt jumpiness k into HARE"
+}

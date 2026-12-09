@@ -1,0 +1,52 @@
+{
+ "half": "A",
+ "n": 51,
+ "GD_minus_N21": -3301.8,
+ "n_GD_better_than_N21": 46,
+ "GD_minus_MISH": 141.1,
+ "n_GD_better_than_MISH": 17,
+ "GD_minus_RBOS": -340.8,
+ "n_GD_better_than_RBOS": 31,
+ "GD_minus_M1SH": -505.8,
+ "n_GD_better_than_M1SH": 33,
+ "GD_minus_RBO": -36186.8,
+ "n_GD_better_than_RBO": 51,
+ "GD_minus_DELTA": -39839.3,
+ "n_GD_better_than_DELTA": 51,
+ "GD_minus_T1": 150.8,
+ "n_GD_better_than_T1": 23,
+ "T1_minus_N21": -3452.6,
+ "behavior": {
+  "GD": 3.8192904741503506,
+  "MISH": 2.791722175007738,
+  "N21": 3.7110093672134137,
+  "ci_GD_minus_MISH": [
+   -0.2686044372781797,
+   1.736623361434921
+  ],
+  "ci_GD_minus_N21": [
+   -1.0163395229709633,
+   1.1872955576452036
+  ]
+ },
+ "rawfit_GD_minus_N21_by_context": {
+  "CP": 744.7,
+  "OB": 1039.7
+ },
+ "rawfit_GD_minus_N21_by_surprise": {
+  "0-0.5": 1820.2,
+  "0.5-1": 847.1,
+  "1-2": 160.6,
+  "2-3": -213.9,
+  "3-5": -414.1,
+  "5-+": -415.6
+ },
+ "criteria": {
+  "H1_GD_beats_N21": true,
+  "H2_GD_beats_Mish": false,
+  "H3_GD_beats_RBOS": true,
+  "H4_behavior_not_worse_than_Mish": true
+ },
+ "verdict_headline": "GD BEATS N21 on fresh independent data",
+ "verdict_graded_rate": "NOT CONFIRMED"
+}
