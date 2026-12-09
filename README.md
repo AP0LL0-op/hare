@@ -78,7 +78,7 @@ Raw data are not redistributed here. Get each dataset from its original source a
 
 - **Code:** Apache License 2.0 (`LICENSE`). Includes an explicit patent grant and patent-retaliation terms.
 - **Text, figures, pre-registrations, findings and results files:** Creative Commons Attribution 4.0 International (`LICENSE-docs`).
-- **Data:** not covered by either license; see the original sources. Per-person results for two datasets (Nassar 2021, Loosen 2024) are withheld pending the authors' permission; Seow & Gillan 2020 results are posted with permission (see `REPRODUCE.md`).
+- **Data:** not covered by either license; see the original sources. Per-person results for Nassar 2021, Loosen 2024, Wall & Cooper, Simoens et al. and Vaghi 2017 are withheld pending the authors' permission or license confirmation; Seow & Gillan 2020 results are posted with permission (see `REPRODUCE.md`).
 
 ## AI assistance
 
