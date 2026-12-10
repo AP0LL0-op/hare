@@ -44,6 +44,7 @@ Everything else is learned by the model itself, including the noise level and th
 - **D131** *(cloud)* and **D132** (`code/d132`, summary only; the 82 MB fit tensor is omitted): k overlaps moderately with θ and f, but no knob can be merged away.
 - **R126** (`code/r126`): exploratory audit of all 1,685 people with noise-aware and noise-blind comparison models. HARE beats N21 and RBO-S overall either way.
 - **R133** (`code/r133`, `code/fm24`): 3-way split of Foucault & Meyniel 2024 on arrival, information-parity manifest, sealed test of HARE-6. Confirmed.
+- **D134** (`code/d134`, exploratory, after v2 was fixed): HARE v2 vs the surprise-gating rule of He et al. (2025, bioRxiv; SIAS), tested inside HARE (their circuit code is not public). HARE fits better than every gate (fixed, adaptive, learned-noise, noisy adaptive) in all 20 dataset splits; with HARE's commit share added, the learned-noise hard gate comes within a median of +7 BIC/session. Split C not used.
 
 ## Known limitations (v2)
 - **Instructed oddballs** (Wall & Cooper): people were told to ignore large surprises; HARE has no instruction input.

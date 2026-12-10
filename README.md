@@ -33,12 +33,10 @@ The pre-registrations are the `PREREG*.md` files in each round folder. They were
 
 The response stage (perception noise, a hold threshold, update noise that grows with the move, and lapses) builds on earlier models of the task, notably Nassar et al. (2021, *Brain*) and Bruckner et al. (2025, *Psychological Review*). Jumpiness is the local counterpart of the per-person likelihood weight in Nassar et al. (2021). He et al. (2025, bioRxiv) also pair local plasticity with a reset signal, in a detailed circuit model.
 
-Preprint: link to add.
-
 ## Repository layout
 
 ```
-code/        one folder per round (v1: R24–R108, D86–D97; v2: D109–D132, R110–R133)
+code/        one folder per round (v1: R24–R108, D86–D97; v2: D109–D134, R110–R133)
   r99/       v1 HARE (MiSh-L in the code), frozen for sealed tests R104/R105
   r104/      sealed test R104, textbook and fair Bayesian comparison models
   r105/      sealed test R105
@@ -48,6 +46,7 @@ code/        one folder per round (v1: R24–R108, D86–D97; v2: D109–D132, R
   r116/      sealed test R116                    r122/  sealed test R122
   d130/      jumpiness k (development)           r133/  v2 HARE-6 and sealed test R133
   fm24/      Foucault & Meyniel 2024: split-on-arrival script and loader
+  d134/      exploratory: HARE vs SIAS-style hard surprise gates (He et al.)
 V2_NOTES.md  index of every v2 round, the v2 model and known limitations
 ledgers/     lockbox split records: seeds, person lists, SHA-256 of sealed files
 results/     per-person fits and round summaries behind the reported numbers
@@ -86,4 +85,4 @@ Code and analyses were written and run by Claude (Anthropic) under the author's 
 
 ## Citation
 
-Archived on Zenodo. Version 1.0, the code behind the preprint: [doi:10.5281/zenodo.24958375](https://doi.org/10.5281/zenodo.24958375). All versions: [doi:10.5281/zenodo.24958374](https://doi.org/10.5281/zenodo.24958374). Citation details are in `CITATION.cff`.
+Archived on Zenodo. Version 2.0 (current, HARE v2): [doi:10.5281/zenodo.25015829](https://doi.org/10.5281/zenodo.25015829). Version 1.0 (v1 model): [doi:10.5281/zenodo.24958375](https://doi.org/10.5281/zenodo.24958375). All versions: [doi:10.5281/zenodo.24958374](https://doi.org/10.5281/zenodo.24958374). Citation details are in `CITATION.cff`.

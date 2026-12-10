@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "HARE: a local learner, and the response stage behind human-like learning"
+title: "HARE v2: a self-taught local learner benchmarked against human adaptive learning"
 authors:
   - family-names: Bostain
     given-names: Vincent
     orcid: "https://orcid.org/0009-0002-3920-6906"
-version: 1.0.0
-doi: 10.5281/zenodo.24958375
-date-released: 2026-12-07
+version: 2.0.1
+doi: 10.5281/zenodo.25015829
+date-released: 2026-12-10
 license: Apache-2.0
 repository-code: "https://github.com/AP0LL0-op/hare"
 keywords:
