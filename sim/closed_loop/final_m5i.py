@@ -1,5 +1,5 @@
-"""M5i FINAL-10: run ONCE. Defined: docs/closed_loop/m5i-final10-definition.md; frozen B3.1: m5i-b31-freeze.md (S1-S8, seeds 1100000+, 60 x 400)."""
-B31CFG = None   # set from the freeze doc before running
+"""M5i FINAL-10: run ONCE. Defined: docs/closed_loop/m5i-final10-definition.md; frozen B4: m5j-b4-freeze.md (B4 replaces B3.1, which failed its stop rule) (S1-S8, seeds 1100000+, 60 x 400)."""
+B4CFG = dict(syn="set", nm="spike", n_nm=500, rmax=10., tau_r=3.)   # m5j-b4-freeze.md
 import sys, os, json, numpy as np
 from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -8,7 +8,7 @@ from agent3 import run_bocpd
 from agent18 import run_bank1
 from agent19 import run_bank2
 from agent20 import run_bank3
-from agent21 import run_bank31
+from agent22 import run_bank4
 from dev_bench import calm, leak
 B21LIF = dict(mode=1, G=.5, I0=.5, J_IE=12., J_EI=128., sd_ge=.3, t_ref=2., ne=50, ni=20, Tw=200., I0_i=0.)
 B2LIF = dict(G=.45, sigma=.6, I0=5., J_IE=150., J_EI=128., Tw=200., ne=50, ni=20, I0_i=0.)
@@ -41,7 +41,7 @@ def rbo_told(x, s, hh):                    # RBO told the true sigma and the tru
         B = min(max(B + al * d, 0.), R)
         Uv = om * s2 + (1 - om) * tau * s2 + om * (1 - om) * (d * (1 - tau)) ** 2; tau = Uv / (Uv + s2)
     return P
-L = {"HARE B3.1": lambda s: run_bank31(s[0], lif=B21LIF, **B31CFG),
+L = {"HARE B4 (NM organ, spike messages)": lambda s: run_bank4(s[0], lif=B21LIF, **B4CFG),
      "HARE B3 (learned synapses)": lambda s: run_bank3(s[0], lif=B21LIF, a1=0., a2=.5, qmin=1e-30, corr="syn"),
      "HARE B2.1 (high-conductance LIF)": lambda s: run_bank2(s[0], hs=.7, lif=B21LIF),
      "HARE spiking B1.3": lambda s: run_bank1(s[0], inp="spikes", lik="bump", post="spikes"),
@@ -52,7 +52,7 @@ NAMES = list(L)
 def job(a):
     nm, k, i = a; s = FIN[k][i]; p = L[nm](s); return nm, k, i, score(p, s[1], s[2])[0], calm(p, s[1], s[2])
 if __name__ == "__main__":
-    assert B31CFG is not None; assert leak(lambda z: run_bank31(z, lif=B21LIF, **B31CFG))
+    assert leak(lambda z: run_bank4(z, lif=B21LIF, **B4CFG))
     with Pool(os.cpu_count()) as pool: out = pool.map(job, [(nm, k, i) for nm in NAMES for k in K for i in range(60)], chunksize=4)
     res = {}; SESS = {}
     for nm in NAMES:
@@ -69,7 +69,7 @@ if __name__ == "__main__":
     for tag, other in (("vs_bocpd", NB), ("vs_b21", "HARE B2.1 (high-conductance LIF)"), ("vs_b3", "HARE B3 (learned synapses)"), ("vs_b13", "HARE spiking B1.3")):
         d = np.array(SESS[N]) - np.array(SESS[other]); ci = np.percentile([rng.choice(d, len(d)).mean() for _ in range(5000)], [2.5, 97.5])
         summ[tag] = dict(diff=float(d.mean()), ci=[float(c) for c in ci], better=int((d < 0).sum()))
-        print(f"B3.1 - {other}: {d.mean():.3f}, 95% CI [{ci[0]:.3f}, {ci[1]:.3f}], better in {(d < 0).sum()}/480")
+        print(f"B4 - {other}: {d.mean():.3f}, 95% CI [{ci[0]:.3f}, {ci[1]:.3f}], better in {(d < 0).sum()}/480")
     for nm in NAMES[1:5]: summ["wins_" + nm] = [k for k in K if res[nm]["per"][k]["mae"] < res[NB]["per"][k]["mae"]]
-    print("B3.1 beats BOCPD in", len(wins), "/8:", wins, "| lowest:", top, "| ON TOP:", on)
+    print("B4 beats BOCPD in", len(wins), "/8:", wins, "| lowest:", top, "| ON TOP:", on)
     res["_summary"] = summ; json.dump(res, open("results/final_m5i.json", "w"), indent=1)

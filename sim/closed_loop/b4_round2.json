@@ -1,0 +1,1 @@
+[["M spike n200 r10 tau5", {"nm": "spike", "n_nm": 200, "rmax": 10.0, "tau_r": 5.0}], ["M spike n200 r10 tau3", {"nm": "spike", "n_nm": 200, "rmax": 10.0, "tau_r": 3.0}], ["M spike n500 r10 tau3", {"nm": "spike", "n_nm": 500, "rmax": 10.0, "tau_r": 3.0}], ["M spike n100 r10 tau5", {"nm": "spike", "n_nm": 100, "rmax": 10.0, "tau_r": 5.0}]]

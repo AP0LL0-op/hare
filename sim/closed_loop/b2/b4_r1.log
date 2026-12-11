@@ -1,0 +1,10 @@
+cores 2, round 1, 9 configs
+  M exact msgs (mult. S)         17.790 calm 7.375 wins 23/27  (2.5 min)
+  M spike n50 r10 tau1           18.710 calm 7.216 wins 13/27  (2.5 min)
+  M spike n50 r10 tau5           18.236 calm 7.280 wins 18/27  (2.5 min)
+  M spike n200 r10 tau1          17.987 calm 7.368 wins 22/27  (2.4 min)
+  M spike n20 r5 tau5            18.740 calm 7.124 wins 13/27  (2.4 min)
+  L learned b1 .25               18.595 calm 7.111 wins 17/27  (2.6 min)
+  L learned b1 .5                19.266 calm 6.817 wins 10/27  (2.6 min)
+  L learned b1 1                 21.318 calm 7.359 wins 6/27  (2.7 min)
+  L learned a2 .25 b1 1          20.360 calm 6.932 wins 8/27  (2.9 min)
