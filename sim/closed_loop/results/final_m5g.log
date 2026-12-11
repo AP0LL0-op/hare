@@ -1,0 +1,13 @@
+HARE B2.1 (high-conductance LIF)   mean 15.160 calm 5.083 | P1:5.68 P2:22.71 P3:14.38 P4:16.67 P5:8.64 P6:21.86 P7:12.83 P8:18.52
+HARE B2 (LIF, FINAL-7)             mean 15.164 calm 5.411 | P1:5.68 P2:23.02 P3:14.50 P4:16.54 P5:8.65 P6:21.58 P7:12.95 P8:18.38
+HARE spiking B1.3                  mean 15.080 calm 5.139 | P1:5.65 P2:22.67 P3:14.34 P4:16.54 P5:8.54 P6:21.69 P7:12.83 P8:18.39
+HARE rate bank (agent18 off)       mean 15.091 calm 5.188 | P1:5.62 P2:22.84 P3:14.42 P4:16.46 P5:8.57 P6:21.66 P7:12.87 P8:18.29
+BOCPD (strong dev tuning)          mean 15.861 calm 5.619 | P1:7.34 P2:24.69 P3:14.90 P4:16.91 P5:9.60 P6:21.53 P7:13.14 P8:18.77
+RBO blind                          mean 17.327 calm 9.660 | P1:6.11 P2:33.47 P3:18.10 P4:17.16 P5:8.44 P6:23.29 P7:13.33 P8:18.72
+delta .3                           mean 23.292 calm 6.957 | P1:13.44 P2:27.63 P3:22.14 P4:24.46 P5:15.19 P6:31.85 P7:22.18 P8:29.45
+RBO told (approx ceiling)          mean 15.242 calm 6.579 | P1:5.77 P2:23.31 P3:14.70 P4:16.65 P5:8.38 P6:21.74 P7:13.02 P8:18.38
+B2.1 - BOCPD (strong dev tuning): -0.700, 95% CI [-0.785, -0.618], better in 373/480
+B2.1 - HARE spiking B1.3: 0.080, 95% CI [0.055, 0.106], better in 175/480
+B2.1 - HARE B2 (LIF, FINAL-7): -0.004, 95% CI [-0.039, 0.030], better in 239/480
+B2.1 - HARE rate bank (agent18 off): 0.070, 95% CI [0.039, 0.101], better in 181/480
+B2.1 beats BOCPD in 7 /8: ['P1', 'P2', 'P3', 'P4', 'P5', 'P7', 'P8'] | lowest: HARE B2.1 (high-conductance LIF) | ON TOP: True

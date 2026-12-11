@@ -12,12 +12,12 @@ from agent13 import lt
 
 _D = os.path.dirname(os.path.abspath(__file__)); _SO = os.path.join(_D, "lif.so")
 if not os.path.exists(_SO) or os.path.getmtime(_SO) < os.path.getmtime(os.path.join(_D, "lif.c")):
-    subprocess.check_call(["gcc", "-O3", "-march=native", "-shared", "-fPIC", "-o", _SO, os.path.join(_D, "lif.c"), "-lm"])
+    subprocess.check_call(["gcc", "-O3", "-march=native", "-ffast-math", "-shared", "-fPIC", "-o", _SO, os.path.join(_D, "lif.c"), "-lm"])
 _lib = ctypes.CDLL(_SO); _P = ctypes.POINTER(ctypes.c_double)
 _lib.lif_trial.argtypes = [ctypes.c_int, ctypes.c_int, _P, _P, _P, _P, ctypes.c_uint64, _P]
 LIF0 = dict(Tw=100., dt=.5, tau_m=20., tau_s=5., tau_ie=5., G=.3, I0=1.6, sigma=.25, J_EI=8., J_IE=30., ne=20, ni=20, t_count=20.,
-            t_ref=2., tau_mi=10., J_EE=0., I0_i=.6)
-_KEYS = ["Tw", "dt", "tau_m", "tau_s", "tau_ie", "G", "I0", "sigma", "J_EI", "J_IE", "ne", "ni", "t_count", "t_ref", "n_expected", "tau_mi", "J_EE", "I0_i"]
+            t_ref=2., tau_mi=10., J_EE=0., I0_i=.6, mode=0, ge_bg=.5, gi_bg=.5, sd_ge=.25, tau_bg=3., E_e=5., E_i=-2., theta=1.5, V_reset=1.)
+_KEYS = ["Tw", "dt", "tau_m", "tau_s", "tau_ie", "G", "I0", "sigma", "J_EI", "J_IE", "ne", "ni", "t_count", "t_ref", "n_expected", "tau_mi", "J_EE", "I0_i", "mode", "ge_bg", "gi_bg", "sd_ge", "tau_bg", "E_e", "E_i", "theta", "V_reset"]
 def _ptr(a): return a.ctypes.data_as(_P)
 
 def lif_counts(cnt_in, lr, bias, lifp, seed):
