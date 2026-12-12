@@ -8,6 +8,15 @@ HARE stands for Hold And REset. Inside the code, the v1 model is still called Mi
 
 HARE is built only from local parts (each quantity is stored and updated where it is used) plus one global reset signal. It learns the noise level and the change rate itself; it is never told them.
 
+The work has two tracks:
+
+1. **Model of people (v1, v2, sealed tests).** HARE is fitted to each person's trial-by-trial predictions in published experiments and compared with existing models on held-out, pre-sealed data. Below.
+2. **Autonomous learner, rebuilt as a brain-like circuit (current work).** HARE makes its own predictions in simulated change-point worlds and learns only from its own errors. No human data is used for training. It is being rebuilt step by step out of spiking neurons, synapses and local rules, and each step is tested once on a new held-out set. See [Current work](#current-work-closed-loop-spiking-hare).
+
+## Goal
+
+A learner that meets the human standard: the same information, the same constraints and the same kinds of errors as a person doing the same task. Beating the best statistical method is not the goal. The working bet is that a more brain-like substrate will produce more human-like learning on its own. Human data serve only as the scorecard for that bet, never as a training signal.
+
 ## Versions
 
 **v2 (current, Dec 9 2026): graded HARE + jumpiness, 6 knobs.** the ordinary learning rate now rises with HARE's own change probability, a graded version of v1's all-or-none reset (R110/R111). Each person also gets one jumpiness setting k, which sets how readily a surprise counts as a change (D130/R133). Development notes for every v2 round are in `V2_NOTES.md`.
@@ -33,6 +42,45 @@ The pre-registrations are the `PREREG*.md` files in each round folder. They were
 
 The response stage (perception noise, a hold threshold, update noise that grows with the move, and lapses) builds on earlier models of the task, notably Nassar et al. (2021, *Brain*) and Bruckner et al. (2025, *Psychological Review*). Jumpiness is the local counterpart of the per-person likelihood weight in Nassar et al. (2021). He et al. (2025, bioRxiv) also pair local plasticity with a reset signal, in a detailed circuit model.
 
+## Current work: closed-loop spiking HARE
+
+All code is in `sim/closed_loop/`, and all write-ups are in `docs/closed_loop/`. Every rung follows the same steps:
+
+1. Define a new held-out set before development starts.
+2. Develop on 27 separate dev world types, broad first and then narrow.
+3. Write a freeze doc before the held-out run.
+4. Run the held-out set once.
+
+"On top" means the lowest mean error among learners that are not told the true noise and change rate, and beating BOCPD (Adams & MacKay 2007, dev-tuned) in at least 5 of 8 worlds. "Cost" is the change in error against the previous rung, with per-session bootstrap 95% CIs.
+
+| Rung | What became biological | Held-out set | On top? | Cost vs previous rung |
+| --- | --- | --- | --- | --- |
+| M3–M4 | 5-unit bank, local recruitment (rate code) | FINAL-2, -3 | yes, 7/8 | locality cost 0 |
+| B1.3 | spike input, spike-sampled beliefs | FINAL-6 | yes, 6/8 | spikes cost 0 |
+| B2 | millisecond LIF neurons + inhibitory interneurons | FINAL-7 | no, 4/8 | +0.08 vs B1.3 |
+| B2.1 | high-conductance LIF state (Petrovici et al. 2016) | FINAL-8 | yes, 7/8 | +0.08 vs B1.3 |
+| B3 | learned synapses | FINAL-9 | no, 4/8 | +0.19 (shelved) |
+| B4 | separate neuromodulator organ (NE-like change rate, ACh-like noise), spike-coded messages | FINAL-10 | yes, 7/8 | −0.03 |
+| C1 | recruitment through the circuit (least-active population resets) | FINAL-11 | yes, 8/8 | −0.005 |
+| C2 | organ memory in integrator populations | FINAL-12 | yes, 8/8 | +0.04 (fragile to mistuning) |
+| D1 | organ memory in continuous millisecond bistable-pool networks | FINAL-13 | yes, 6/8 | +0.17 (robust to ±0.5% mistuning) |
+| E1 | unit memory in limited, noisy Hebbian/Bayesian synapses; priors in excitability | FINAL-14 | yes, 7/8 | +0.06 |
+| E2 | continuously running inference circuit (no per-outcome reset); priors in limited, noisy intrinsic excitability | FINAL-15 | yes, 6/8 | −0.01 (none) |
+
+On FINAL-15, E2 averaged 14.69 against BOCPD's 15.18. Per session it was −0.49 (95% CI −0.57 to −0.41) and better in 340 of 480 sessions. Running the circuit continuously cost nothing: E2 − E1 was −0.01 (95% CI −0.05 to +0.03). The whole biological build costs +0.33 against the identical-code rate bank. The rate bank has beaten BOCPD on every held-out set from FINAL-2 to FINAL-15. The recurring weak spot is heavy-tailed noise and outliers.
+
+One finding from E2 development: ongoing activity alone could not carry the graded prior between outcomes (+1.27 on dev, with or without self-excitation). The prior is held instead in each population's intrinsic excitability, which is set locally from its own spikes and stored with the same noise and 8-bit limits as the synapses.
+
+**People side check (exploratory, not a sealed test).** We ran every HARE version on the same Nassar et al. (2021) change-point sequences that 78 people saw. HARE errs about 22.1–22.5; people err 28.9 (E2: 22.4). HARE has no eyes, hands, fatigue or motor noise, so this gap is expected. It is why the human standard, not raw error, is the target.
+
+**Full spiking is done.** As of E2, nothing in HARE is re-initialized between outcomes except a recruited unit's own population. All state lives in spiking neurons, limited synapses and limited excitability, updated by local rules.
+
+## Next goals
+
+1. **Emergence check.** Score every rung against people on the same sequences, using error patterns, not only error size, and see whether human-likeness rises as the substrate gets more biological.
+2. **Human standard.** Give HARE the constraints a person has (perception noise, motor output, limited attention), and compare like with like.
+3. **Write-up.** Archive the closed-loop work alongside v1 and v2.
+
 ## Repository layout
 
 ```
@@ -47,6 +95,8 @@ code/        one folder per round (v1: R24–R108, D86–D97; v2: D109–D134, R
   d130/      jumpiness k (development)           r133/  v2 HARE-6 and sealed test R133
   fm24/      Foucault & Meyniel 2024: split-on-arrival script and loader
   d134/      exploratory: HARE vs SIAS-style hard surprise gates (He et al.)
+sim/closed_loop/  autonomous learner and spiking build (worlds, agents, C kernels, held-out runners final_m*.py)
+docs/closed_loop/ plans, freeze docs and results for every closed-loop rung (M0–M5o)
 V2_NOTES.md  index of every v2 round, the v2 model and known limitations
 ledgers/     lockbox split records: seeds, person lists, SHA-256 of sealed files
 results/     per-person fits and round summaries behind the reported numbers

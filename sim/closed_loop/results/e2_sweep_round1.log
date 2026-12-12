@@ -1,0 +1,7 @@
+cores 2, round 1, 6 configs
+  cont bias gap0                 18.168 calm 7.566 wins 19/27  (19.9 min)
+  cont bias gap200               18.138 calm 7.455 wins 20/27  (21.9 min)
+  act gap200 JEE0                19.478 calm 9.883 wins 5/27  (20.7 min)
+  act gap200 JEE3                19.441 calm 9.926 wins 5/27  (20.8 min)
+  act gap50 JEE3                 19.444 calm 10.007 wins 5/27  (18.6 min)
+  act gap0 JEE0                  19.479 calm 9.966 wins 5/27  (18.0 min)
