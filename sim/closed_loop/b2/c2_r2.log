@@ -1,0 +1,5 @@
+cores 2, round 2, 4 configs
+  C2 n5000 T3 tau3               17.870 calm 7.248 wins 24/27  (2.0 min)
+  C2 n2000 T5 tau3               17.902 calm 7.252 wins 22/27  (2.0 min)
+  C2 n5000 T5 tau3               17.886 calm 7.252 wins 23/27  (2.0 min)
+  C2 n2000 T3 tau5               17.928 calm 7.266 wins 23/27  (2.0 min)

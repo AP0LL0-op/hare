@@ -1,0 +1,14 @@
+HARE C2 (spiking NM organ)         mean 14.818 calm 4.048 | V1:13.07 V2:19.37 V3:12.05 V4:14.75 V5:9.94 V6:22.03 V7:13.03 V8:14.31
+HARE C1 (circuit recruitment)      mean 14.775 calm 4.069 | V1:13.04 V2:19.37 V3:11.98 V4:14.71 V5:9.91 V6:21.86 V7:13.02 V8:14.30
+HARE B4 (NM organ, spike messages) mean 14.765 calm 4.080 | V1:13.05 V2:19.36 V3:12.01 V4:14.65 V5:9.86 V6:21.84 V7:13.02 V8:14.32
+HARE spiking B1.3                  mean 14.745 calm 4.093 | V1:13.01 V2:19.30 V3:11.91 V4:14.62 V5:9.77 V6:21.91 V7:13.09 V8:14.35
+HARE rate bank (agent18 off)       mean 14.681 calm 4.099 | V1:12.95 V2:19.32 V3:11.89 V4:14.51 V5:9.80 V6:21.66 V7:13.07 V8:14.26
+BOCPD (strong dev tuning)          mean 15.547 calm 4.414 | V1:14.53 V2:19.48 V3:12.61 V4:15.26 V5:10.40 V6:23.22 V7:13.98 V8:14.90
+RBO blind                          mean 15.826 calm 6.741 | V1:13.15 V2:25.32 V3:13.54 V4:14.80 V5:10.21 V6:21.58 V7:13.07 V8:14.94
+delta .3                           mean 24.441 calm 5.769 | V1:25.06 V2:26.64 V3:20.54 V4:21.49 V5:16.46 V6:37.33 V7:23.94 V8:24.05
+RBO told (approx ceiling)          mean 14.817 calm 5.295 | V1:13.06 V2:19.85 V3:12.09 V4:14.71 V5:9.75 V6:21.58 V7:13.09 V8:14.42
+C2 - BOCPD (strong dev tuning): -0.729, 95% CI [-0.790, -0.664], better in 412/480
+C2 - HARE C1 (circuit recruitment): 0.043, 95% CI [0.010, 0.080], better in 213/480
+C2 - HARE B4 (NM organ, spike messages): 0.053, 95% CI [0.023, 0.087], better in 215/480
+C2 - HARE spiking B1.3: 0.073, 95% CI [0.039, 0.112], better in 202/480
+C2 beats BOCPD in 8 /8: ['V1', 'V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8'] | lowest: HARE C2 (spiking NM organ) | ON TOP: True
