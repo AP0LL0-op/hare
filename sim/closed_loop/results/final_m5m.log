@@ -1,0 +1,18 @@
+HARE D1 (continuous pool memory)   mean 15.847 calm 4.856 | W1:7.81 W2:24.01 W3:14.64 W4:17.51 W5:10.81 W6:23.73 W7:12.12 W8:16.15
+HARE C2 (spiking NM organ)         mean 15.679 calm 4.832 | W1:7.76 W2:23.69 W3:14.28 W4:17.33 W5:10.77 W6:23.63 W7:11.94 W8:16.04
+HARE C1 (circuit recruitment)      mean 15.616 calm 4.809 | W1:7.75 W2:23.58 W3:14.25 W4:17.18 W5:10.74 W6:23.53 W7:11.94 W8:15.96
+HARE spiking B1.3                  mean 15.569 calm 4.832 | W1:7.70 W2:23.44 W3:14.19 W4:17.13 W5:10.64 W6:23.70 W7:11.97 W8:15.78
+HARE rate bank (agent18 off)       mean 15.537 calm 4.879 | W1:7.65 W2:23.58 W3:14.26 W4:16.99 W5:10.67 W6:23.47 W7:11.97 W8:15.71
+BOCPD (strong dev tuning)          mean 16.254 calm 5.162 | W1:9.05 W2:24.04 W3:14.53 W4:17.66 W5:11.72 W6:24.40 W7:12.54 W8:16.09
+RBO blind                          mean 16.739 calm 7.930 | W1:8.08 W2:30.08 W3:15.98 W4:17.31 W5:10.38 W6:22.99 W7:12.38 W8:16.70
+delta .3                           mean 24.816 calm 6.347 | W1:16.51 W2:30.40 W3:23.12 W4:25.52 W5:18.12 W6:38.10 W7:20.59 W8:26.16
+RBO told (approx ceiling)          mean 15.592 calm 6.152 | W1:7.89 W2:23.97 W3:14.04 W4:17.19 W5:10.37 W6:23.08 W7:12.12 W8:16.06
+D1 - BOCPD (strong dev tuning): -0.407, 95% CI [-0.475, -0.337], better in 353/480
+D1 - HARE C2 (spiking NM organ): 0.168, 95% CI [0.123, 0.213], better in 152/480
+D1 - HARE C1 (circuit recruitment): 0.231, 95% CI [0.191, 0.270], better in 122/480
+D1 - HARE spiking B1.3: 0.278, 95% CI [0.233, 0.325], better in 120/480
+D1 beats BOCPD in 6 /8: ['W1', 'W2', 'W4', 'W5', 'W6', 'W7'] | lowest: HARE D1 (continuous pool memory) | ON TOP: True
+rob D1 mis-.005: W2+W6 mean 23.952 vs unmistuned 23.869 (change +0.082)
+rob D1 mis+.005: W2+W6 mean 23.935 vs unmistuned 23.869 (change +0.066)
+rob C2 eps-.005: W2+W6 mean 23.919 vs unmistuned 23.660 (change +0.259)
+rob C2 eps+.005: W2+W6 mean 27.750 vs unmistuned 23.660 (change +4.090)

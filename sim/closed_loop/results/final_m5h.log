@@ -1,0 +1,13 @@
+HARE B3 (learned synapses)         mean 14.625 calm 4.970 | R1:9.62 R2:21.56 R3:11.86 R4:15.93 R5:7.87 R6:24.01 R7:12.75 R8:13.40
+HARE B2.1 (high-conductance LIF)   mean 14.434 calm 4.636 | R1:9.58 R2:21.23 R3:11.50 R4:15.37 R5:7.84 R6:24.01 R7:12.50 R8:13.43
+HARE spiking B1.3                  mean 14.374 calm 4.702 | R1:9.53 R2:21.20 R3:11.51 R4:15.32 R5:7.68 R6:23.93 R7:12.53 R8:13.29
+HARE rate bank (agent18 off)       mean 14.365 calm 4.775 | R1:9.49 R2:21.24 R3:11.64 R4:15.20 R5:7.74 R6:23.79 R7:12.56 R8:13.27
+BOCPD (strong dev tuning)          mean 14.968 calm 4.949 | R1:11.02 R2:21.63 R3:11.65 R4:15.72 R5:9.01 R6:23.96 R7:12.68 R8:14.07
+RBO blind                          mean 15.632 calm 7.902 | R1:9.84 R2:27.82 R3:13.33 R4:15.63 R5:7.32 R6:23.85 R7:13.33 R8:13.93
+delta .3                           mean 22.667 calm 6.259 | R1:19.74 R2:27.90 R3:18.99 R4:22.59 R5:12.62 R6:36.34 R7:20.21 R8:22.95
+RBO told (approx ceiling)          mean 14.396 calm 6.010 | R1:9.68 R2:21.87 R3:11.02 R4:15.45 R5:7.38 R6:23.58 R7:12.66 R8:13.53
+B3 - BOCPD (strong dev tuning): -0.343, 95% CI [-0.424, -0.260], better in 316/480
+B3 - HARE B2.1 (high-conductance LIF): 0.191, 95% CI [0.141, 0.244], better in 180/480
+B3 - HARE spiking B1.3: 0.251, 95% CI [0.202, 0.301], better in 131/480
+B3 - HARE rate bank (agent18 off): 0.260, 95% CI [0.212, 0.312], better in 143/480
+B3 beats BOCPD in 4 /8: ['R1', 'R2', 'R5', 'R8'] | lowest: HARE B3 (learned synapses) | ON TOP: False

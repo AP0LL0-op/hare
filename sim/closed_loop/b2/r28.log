@@ -1,0 +1,7 @@
+A pure                 22.114 calm 13.570 wins 5/27
+B a2 1                 19.475 calm 7.560 wins 11/27
+B a2 .5                18.210 calm 7.987 wins 19/27
+B a2 2                 23.195 calm 9.041 wins 4/27
+B a1 .3 a2 1           20.320 calm 7.340 wins 8/27
+B a2 1 qmin 1e-2       21.896 calm 7.974 wins 4/27
+B a2 1 corr v          19.508 calm 7.717 wins 11/27

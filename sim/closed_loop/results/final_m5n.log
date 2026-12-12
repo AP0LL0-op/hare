@@ -1,0 +1,14 @@
+HARE E1 (memory in synapses)       mean 13.712 calm 4.193 | Y1:9.20 Y2:16.69 Y3:13.43 Y4:14.15 Y5:10.80 Y6:19.47 Y7:12.91 Y8:13.05
+HARE D1 (continuous pool memory)   mean 13.654 calm 4.067 | Y1:9.16 Y2:16.52 Y3:13.41 Y4:14.10 Y5:10.73 Y6:19.49 Y7:12.83 Y8:12.99
+HARE C2 (spiking NM organ)         mean 13.493 calm 4.014 | Y1:9.09 Y2:16.16 Y3:13.04 Y4:14.02 Y5:10.60 Y6:19.41 Y7:12.74 Y8:12.87
+HARE spiking B1.3                  mean 13.412 calm 4.098 | Y1:9.05 Y2:15.96 Y3:13.01 Y4:13.96 Y5:10.51 Y6:19.30 Y7:12.76 Y8:12.76
+HARE rate bank (agent18 off)       mean 13.376 calm 4.121 | Y1:9.01 Y2:16.04 Y3:13.03 Y4:13.86 Y5:10.51 Y6:19.09 Y7:12.74 Y8:12.71
+BOCPD (strong dev tuning)          mean 14.116 calm 4.293 | Y1:10.44 Y2:16.15 Y3:13.46 Y4:14.65 Y5:11.19 Y6:20.74 Y7:13.16 Y8:13.13
+RBO blind                          mean 14.574 calm 6.721 | Y1:9.41 Y2:21.17 Y3:15.15 Y4:14.06 Y5:10.83 Y6:19.06 Y7:12.97 Y8:13.95
+delta .3                           mean 22.427 calm 5.852 | Y1:18.70 Y2:22.77 Y3:21.40 Y4:21.28 Y5:18.65 Y6:33.48 Y7:21.72 Y8:21.42
+RBO told (approx ceiling)          mean 13.607 calm 5.227 | Y1:9.29 Y2:16.66 Y3:13.38 Y4:14.00 Y5:10.58 Y6:18.98 Y7:12.83 Y8:13.12
+E1 - BOCPD (strong dev tuning): -0.404, 95% CI [-0.476, -0.329], better in 336/480
+E1 - HARE D1 (continuous pool memory): 0.058, 95% CI [0.018, 0.097], better in 210/480
+E1 - HARE C2 (spiking NM organ): 0.219, 95% CI [0.171, 0.262], better in 115/480
+E1 - HARE spiking B1.3: 0.300, 95% CI [0.261, 0.341], better in 101/480
+E1 beats BOCPD in 7 /8: ['Y1', 'Y3', 'Y4', 'Y5', 'Y6', 'Y7', 'Y8'] | lowest: HARE E1 (memory in synapses) | ON TOP: True

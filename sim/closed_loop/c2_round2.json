@@ -1,0 +1,1 @@
+[["robust n5000 T3 eps-.005", {"nm": "int", "n_int": 5000, "T_int": 3.0, "eps": -0.005}], ["robust n5000 T3 eps+.005", {"nm": "int", "n_int": 5000, "T_int": 3.0, "eps": 0.005}]]

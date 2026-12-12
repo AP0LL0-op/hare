@@ -1,0 +1,1 @@
+[["D1 P50 T400 c0", {"nm": "pools", "P_pool": 50, "T_pool": 400, "cJ": 0.0}], ["D1 P50 T400 c-0.6", {"nm": "pools", "P_pool": 50, "T_pool": 400, "cJ": -0.6}], ["D1 P100 T400 c0.6", {"nm": "pools", "P_pool": 100, "T_pool": 400, "cJ": 0.6}]]
