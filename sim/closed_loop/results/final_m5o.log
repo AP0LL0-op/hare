@@ -1,0 +1,15 @@
+HARE E2 (continuous circuit)       mean 14.694 calm 4.815 | Z1:11.18 Z2:17.10 Z3:12.21 Z4:16.57 Z5:8.54 Z6:26.22 Z7:12.08 Z8:13.66
+HARE E1 (memory in synapses)       mean 14.705 calm 4.855 | Z1:11.13 Z2:17.17 Z3:12.19 Z4:16.63 Z5:8.59 Z6:26.19 Z7:12.05 Z8:13.69
+HARE D1 (continuous pool memory)   mean 14.632 calm 4.746 | Z1:11.13 Z2:17.02 Z3:12.08 Z4:16.51 Z5:8.57 Z6:26.19 Z7:12.04 Z8:13.51
+HARE spiking B1.3                  mean 14.417 calm 4.750 | Z1:11.02 Z2:16.32 Z3:11.88 Z4:16.27 Z5:8.38 Z6:26.18 Z7:11.99 Z8:13.30
+HARE rate bank (agent18 off)       mean 14.362 calm 4.805 | Z1:10.95 Z2:16.29 Z3:11.94 Z4:16.25 Z5:8.45 Z6:25.85 Z7:11.99 Z8:13.18
+BOCPD (strong dev tuning)          mean 15.181 calm 5.083 | Z1:12.92 Z2:16.82 Z3:12.19 Z4:16.58 Z5:9.53 Z6:26.85 Z7:12.78 Z8:13.79
+RBO blind                          mean 15.684 calm 7.523 | Z1:11.41 Z2:24.54 Z3:13.09 Z4:16.79 Z5:7.94 Z6:25.42 Z7:12.01 Z8:14.27
+delta .3                           mean 23.108 calm 6.125 | Z1:23.03 Z2:21.98 Z3:19.68 Z4:21.61 Z5:13.35 Z6:41.33 Z7:21.45 Z8:22.44
+RBO told (approx ceiling)          mean 14.416 calm 5.753 | Z1:11.08 Z2:17.15 Z3:11.57 Z4:16.45 Z5:8.05 Z6:25.50 Z7:11.97 Z8:13.56
+E2 - BOCPD (strong dev tuning): -0.487, 95% CI [-0.569, -0.407], better in 340/480
+E2 - HARE E1 (memory in synapses): -0.010, 95% CI [-0.053, 0.030], better in 240/480
+E2 - HARE D1 (continuous pool memory): 0.062, 95% CI [0.022, 0.101], better in 202/480
+E2 - HARE spiking B1.3: 0.277, 95% CI [0.229, 0.326], better in 131/480
+E2 - HARE rate bank (agent18 off): 0.333, 95% CI [0.282, 0.382], better in 113/480
+E2 beats BOCPD in 6 /8: ['Z1', 'Z4', 'Z5', 'Z6', 'Z7', 'Z8'] | lowest: HARE E2 (continuous circuit) | ON TOP: True

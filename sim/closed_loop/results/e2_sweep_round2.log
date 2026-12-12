@@ -1,0 +1,4 @@
+cores 2, round 2, 3 configs
+  exc gap200 rate1               18.185 calm 7.603 wins 20/27  (20.6 min)
+  exc gap200 rate.5              18.413 calm 7.407 wins 18/27  (22.4 min)
+  exc gap200 harsh (noise.3 6bit) 18.417 calm 8.014 wins 16/27  (21.1 min)

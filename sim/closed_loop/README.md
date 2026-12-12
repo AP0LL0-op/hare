@@ -4,6 +4,8 @@ HARE as an autonomous learner: it makes its own predictions in simulated change-
 
 Write-ups (plans written before each held-out run, then results): `docs/closed_loop/`.
 
+**Update:** the spiking build has continued past M5/B1.3 through B2 → E2 (FINAL-7 to FINAL-15), with runners `final_m5f.py`–`final_m5o.py` and agents `agent19.py`–`agent27.py` (C kernels `lif.c`, `lif2.c`, `nmpool.c`). The top-level `README.md` has the current table and goals. The sections below describe the state at FINAL-6.
+
 ## Headline (M5, FINAL-6 held-out set, run once)
 A spiking version of the 5-unit bank (`agent18.run_bank1` with spike input, spike-sampled beliefs, smooth synaptic-bump likelihood):
 
