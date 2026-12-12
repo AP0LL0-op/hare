@@ -1,0 +1,7 @@
+cores 2, round 1, 5 configs
+  C1 spikes vig0                 17.833 calm 7.323 wins 23/27  (1.9 min)
+cores 2, round 1, 5 configs
+  C1 spikes vig.01               17.919 calm 7.345 wins 23/27  (1.9 min)
+  C1 spikes vig.05               18.415 calm 7.491 wins 16/27  (1.8 min)
+  C1 spikes vig.2                22.015 calm 10.476 wins 3/27  (1.8 min)
+  rule vig.05                    18.411 calm 7.646 wins 16/27  (1.8 min)
