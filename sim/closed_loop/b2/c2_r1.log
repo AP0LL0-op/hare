@@ -1,0 +1,7 @@
+cores 2, round 1, 6 configs
+  C2 n500 T1 tau3                18.320 calm 7.351 wins 20/27  (2.0 min)
+  C2 n500 T3 tau3                18.096 calm 7.278 wins 20/27  (1.9 min)
+  C2 n2000 T1 tau3               18.049 calm 7.390 wins 21/27  (2.0 min)
+  C2 n2000 T3 tau3               17.951 calm 7.308 wins 22/27  (1.9 min)
+  C2 n500 T1 tau1                18.264 calm 7.457 wins 19/27  (1.9 min)
+  C2 n200 T1 tau3                18.865 calm 7.527 wins 10/27  (2.0 min)

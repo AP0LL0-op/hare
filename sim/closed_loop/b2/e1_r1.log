@@ -1,0 +1,4 @@
+cores 2, round 1, 3 configs
+  E1 exact synapses              18.079 calm 7.359 wins 20/27  (13.5 min)
+  E1 mild realistic (noise .1, 8 bits, floor .005) 18.186 calm 7.476 wins 19/27  (13.3 min)
+  E1 harsh (noise .3, 6 bits, floor .01) 18.209 calm 7.525 wins 19/27  (13.4 min)

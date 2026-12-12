@@ -1,0 +1,14 @@
+HARE C1 (circuit recruitment)      mean 15.109 calm 4.722 | T1:9.57 T2:18.84 T3:13.98 T4:18.09 T5:7.60 T6:27.94 T7:11.36 T8:13.49
+HARE B4 (NM organ, spike messages) mean 15.114 calm 4.710 | T1:9.59 T2:18.83 T3:13.95 T4:18.09 T5:7.57 T6:27.97 T7:11.37 T8:13.55
+HARE B2.1 (high-conductance LIF)   mean 15.143 calm 4.678 | T1:9.53 T2:18.62 T3:14.02 T4:18.09 T5:7.54 T6:28.45 T7:11.38 T8:13.52
+HARE spiking B1.3                  mean 15.070 calm 4.714 | T1:9.50 T2:18.59 T3:13.87 T4:18.07 T5:7.35 T6:28.36 T7:11.36 T8:13.47
+HARE rate bank (agent18 off)       mean 14.997 calm 4.736 | T1:9.44 T2:18.63 T3:13.88 T4:17.83 T5:7.43 T6:28.00 T7:11.36 T8:13.40
+BOCPD (strong dev tuning)          mean 15.854 calm 5.156 | T1:11.34 T2:19.67 T3:14.35 T4:18.74 T5:8.36 T6:28.33 T7:11.87 T8:14.17
+RBO blind                          mean 16.415 calm 7.833 | T1:9.94 T2:28.89 T3:15.07 T4:17.86 T5:6.86 T6:27.16 T7:11.60 T8:13.93
+delta .3                           mean 23.699 calm 6.174 | T1:21.14 T2:23.83 T3:22.54 T4:26.67 T5:10.50 T6:42.21 T7:19.61 T8:23.10
+RBO told (approx ceiling)          mean 15.004 calm 5.903 | T1:9.55 T2:19.49 T3:13.93 T4:17.88 T5:7.00 T6:27.22 T7:11.42 T8:13.53
+C1 - BOCPD (strong dev tuning): -0.744, 95% CI [-0.808, -0.680], better in 417/480
+C1 - HARE B4 (NM organ, spike messages): -0.005, 95% CI [-0.034, 0.025], better in 235/480
+C1 - HARE B2.1 (high-conductance LIF): -0.034, 95% CI [-0.073, 0.004], better in 261/480
+C1 - HARE spiking B1.3: 0.039, 95% CI [0.001, 0.078], better in 227/480
+C1 beats BOCPD in 8 /8: ['T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8'] | lowest: HARE C1 (circuit recruitment) | ON TOP: True

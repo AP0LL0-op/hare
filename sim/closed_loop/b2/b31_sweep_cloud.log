@@ -1,0 +1,41 @@
+cores: 2; BOCPD dev mean 18.941
+  ref B2.1 (set synapses)                        17.812 calm 7.290 wins 24/27
+  ref B3 (learned, no fix)                       18.194 calm 8.009 wins 19/27
+  H1 r3                                          18.249 calm 8.351 wins 15/27
+  H3 r3                                          18.747 calm 9.676 wins 12/27
+  H1 r2                                          18.214 calm 8.276 wins 18/27
+  W1 cap1.5                                      18.315 calm 7.858 wins 18/27
+  W2 cap1.2                                      18.643 calm 7.832 wins 16/27
+  H1 r3 + W1                                     18.337 calm 8.219 wins 16/27
+  D.5 kd2                                        18.183 calm 8.348 wins 17/27
+  D1 kd2                                         18.221 calm 8.785 wins 16/27
+  D1 kd1                                         18.512 calm 9.681 wins 13/27
+broad done in 31.1 min
+  D.5 kd2 | Dd x0.5                              18.183 calm 8.192 wins 18/27
+  D.5 kd2 | Dd x1.5                              18.191 calm 8.578 wins 18/27
+  D.5 kd2 | Dd x2.0                              18.221 calm 8.785 wins 16/27
+  D.5 kd2 | kd 1.5                               18.220 calm 8.555 wins 17/27
+  D.5 kd2 | kd 2.5                               18.182 calm 8.185 wins 17/27
+  D.5 kd2 + H1 r2                                18.238 calm 8.576 wins 16/27
+  D.5 kd2 + W1 cap1.5                            18.240 calm 8.260 wins 17/27
+
+B3.1 dev sweep (49.7 min). Narrow round around: D.5 kd2
+variant                                          dev mean   calm  wins
+ref B2.1 (set synapses)                            17.812  7.290  24/27
+D.5 kd2 | kd 2.5                                   18.182  8.185  17/27
+D.5 kd2                                            18.183  8.348  17/27
+D.5 kd2 | Dd x0.5                                  18.183  8.192  18/27
+D.5 kd2 | Dd x1.5                                  18.191  8.578  18/27
+ref B3 (learned, no fix)                           18.194  8.009  19/27
+H1 r2                                              18.214  8.276  18/27
+D.5 kd2 | kd 1.5                                   18.220  8.555  17/27
+D1 kd2                                             18.221  8.785  16/27
+D.5 kd2 | Dd x2.0                                  18.221  8.785  16/27
+D.5 kd2 + H1 r2                                    18.238  8.576  16/27
+D.5 kd2 + W1 cap1.5                                18.240  8.260  17/27
+H1 r3                                              18.249  8.351  15/27
+W1 cap1.5                                          18.315  7.858  18/27
+H1 r3 + W1                                         18.337  8.219  16/27
+D1 kd1                                             18.512  9.681  13/27
+W2 cap1.2                                          18.643  7.832  16/27
+H3 r3                                              18.747  9.676  12/27
